@@ -1,0 +1,40 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:tns="https://leandro.com/customer"
+           targetNamespace="https://leandro.com/customer"
+           elementFormDefault="qualified">
+
+    <xs:element name="getClientesResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="clientes" type="tns:ClienteResponse"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="getClientesRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="nombre" type="xs:string"/>
+                <xs:element name="paterno" type="xs:string"/>
+                <xs:element name="materno" type="xs:string"/>
+                <xs:element name="telefono" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="ClienteResponse">
+        <xs:sequence>
+            <xs:element name="status" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="Cliente">
+        <xs:sequence>
+            <xs:element name="nombre" type="xs:string"/>
+            <xs:element name="paterno" type="xs:string"/>
+            <xs:element name="materno" type="xs:string"/>
+            <xs:element name="telefono" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+</xs:schema>
